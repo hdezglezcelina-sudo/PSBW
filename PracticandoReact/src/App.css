@@ -1,0 +1,20 @@
+.app { max-width: 1100px; margin: 0 auto; }
+.encabezado { text-align: center; margin-bottom: 20px; }
+.contenido { display: grid; grid-template-columns: 320px 1fr; gap: 20px; }
+@media (max-width: 800px) { .contenido { grid-template-columns: 1fr; } }
+
+.panel { background: white; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.panel label { display: block; margin-top: 10px; font-weight: bold; }
+.panel input:not([type="checkbox"]), .panel select { width: 100%; padding: 6px; box-sizing: border-box; }
+.check { display: flex !important; gap: 8px; align-items: center; }
+
+button { margin: 10px 6px 0 0; padding: 6px 12px; cursor: pointer; }
+.lista {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+
+.mensaje { padding: 8px; border-radius: a4px; }
+.error { background: #fde2e2; color: #a12020; }
+.exito { background: #def5e5; color: #1d6b3a; }
