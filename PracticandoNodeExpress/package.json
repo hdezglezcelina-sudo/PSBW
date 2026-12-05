@@ -1,0 +1,32 @@
+{
+  "name": "practicandonodeexpress",
+  "version": "1.0.0",
+  "description": "Instalación y ejecución     En la carpeta PracticandoNodeExpress: cd ruta\\PracticandoNodeExpress         npm install     Preparar las bases de datos         node material_apoyo/preparar.cjs 05 ejercicio05/muestras.sqlite         node material_apoyo/preparar.cjs 06 ejercicio06/observaciones.sqlite         node material_apoyo/preparar.cjs 07 ejercicio07/paquetes.sqlite         node material_apoyo/preparar.cjs 09 ejercicio09/registros.sqlite         node ejercicio10/init.cjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start:1": "node ejercicio01/app.cjs",
+    "start:2": "node ejercicio02/app.cjs",
+    "start:3": "node ejercicio03/app.cjs",
+    "start:4": "node ejercicio04/app.cjs",
+    "start:9": "node ejercicio09/app.cjs",
+    "start:10": "node ejercicio10/app.cjs",
+    "prueba:1": "node ejercicio01/pruebas.cjs",
+    "prueba:2": "node ejercicio02/pruebas.cjs",
+    "prueba:3": "node ejercicio03/pruebas.cjs",
+    "prueba:4": "node ejercicio04/pruebas.cjs",
+    "demo:5": "node ejercicio05/pruebas.cjs",
+    "demo:6": "node ejercicio06/pruebas.cjs",
+    "demo:7": "node ejercicio07/pruebas.cjs",
+    "demo:8": "node ejercicio08/pruebas.cjs",
+    "prueba:9": "node ejercicio09/pruebas.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "sqlite3": "^5.1.7"
+  }
+}
