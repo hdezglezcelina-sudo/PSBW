@@ -11,7 +11,7 @@ Instalación y ejecución
 Ejercicio 1
 Archivos y comando exacto de ejecución, puerto cuando corresponda y ubicación del archivo SQLite3.
     Archivo: ejercicio01/app.cjs Pruebas: ejercicio01/pruebas.cjs
-    Ejecución: node ejercicio01/app.cjs (desde cd ruta\PracticandoNodeExpress)
+    Ejecución: node ejercicio01/pruebas.cjs (desde cd ruta \PracticandoNodeExpress)
     Puerto: 3001
 Qué recibe, qué devuelve, validaciones aplicadas y evidencias de las pruebas.
     Recibe solicitudes POST /api/duraciones con {"segundos":[...]}.
